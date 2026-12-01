@@ -24,6 +24,7 @@ import {
   NzCascaderSize,
   NzShowSearchOptions
 } from 'ng-zorro-antd/cascader';
+import { NzCountConfig } from 'ng-zorro-antd/input';
 import { NzCheckboxComponent, NzCheckboxGroupComponent } from 'ng-zorro-antd/checkbox';
 import { NzColorPickerComponent } from 'ng-zorro-antd/color-picker';
 import { NzSizeDSType, NzSizeLDSType, NzVariant } from 'ng-zorro-antd/core/types';
@@ -122,6 +123,8 @@ export interface TextFieldControlSchema<Key extends SingleSchemaKey = SingleSche
     prefix?: MaybeSchemaReactiveFn<TextFieldControlSchema, string | TemplateRef<void> | null>;
     suffix?: MaybeSchemaReactiveFn<TextFieldControlSchema, string | TemplateRef<void> | null>;
   };
+  showCount?: boolean;
+  countConfig?: NzCountConfig;
 }
 
 /**

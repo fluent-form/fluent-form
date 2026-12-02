@@ -11,7 +11,7 @@
     schema.type === 'password' ||
     schema.type === 'search';
   @let hasControlWrapper = ControlWrapperDirective | inject: { optional: true };
-  @let countConfig = $any(schema.counter);
+  @let countConfig = typeof schema.counter === 'boolean' ? undefined : schema.counter;
 
   @if (!(schema.hidden | reactive: model : schema : control)) {
     @if (hasWrapper) {

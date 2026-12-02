@@ -63,7 +63,7 @@ export class TextFieldExampleComponent {
       .label('With clear button')
       .placeholder('Please enter')
       .clearable(true)
-      .showCount(true)
+      .counter(true)
       .col(4);
 
     textField('counter')
@@ -71,8 +71,7 @@ export class TextFieldExampleComponent {
       .placeholder('Please enter')
       .clearable(true)
       .defaultValue('AA🔥🔥')
-      .showCount(true)
-      .countConfig({
+      .counter({
         max: 20,
         strategy: this.countStrategyFn
       })

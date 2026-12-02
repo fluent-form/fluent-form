@@ -123,8 +123,7 @@ export interface TextFieldControlSchema<Key extends SingleSchemaKey = SingleSche
     prefix?: MaybeSchemaReactiveFn<TextFieldControlSchema, string | TemplateRef<void> | null>;
     suffix?: MaybeSchemaReactiveFn<TextFieldControlSchema, string | TemplateRef<void> | null>;
   };
-  showCount?: boolean;
-  countConfig?: NzCountConfig;
+  counter?: boolean | NzCountConfig;
 }
 
 /**

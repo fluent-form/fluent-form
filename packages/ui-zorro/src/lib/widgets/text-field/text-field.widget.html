@@ -4,8 +4,14 @@
   @let prefix = schema.affixes?.prefix | reactive: model : schema : control | template;
   @let suffix = schema.affixes?.suffix | reactive: model : schema : control | template;
   @let hasWrapper =
-    schema.affixes || schema.addons || schema.clearable || schema.type === 'password' || schema.type === 'search';
+    schema.affixes ||
+    schema.addons ||
+    schema.clearable ||
+    schema.counter ||
+    schema.type === 'password' ||
+    schema.type === 'search';
   @let hasControlWrapper = ControlWrapperDirective | inject: { optional: true };
+  @let countConfig = typeof schema.counter === 'boolean' ? undefined : schema.counter;
 
   @if (!(schema.hidden | reactive: model : schema : control)) {
     @if (hasWrapper) {
@@ -18,7 +24,9 @@
             [offset]="schema.col | col: 'offset'"
             [class]="schema.class | reactive: model : schema : control | class"
             [style]="schema.style | reactive: model : schema : control | style"
-            [nzAllowClear]="schema.clearable">
+            [nzAllowClear]="schema.clearable"
+            [nzShowCount]="schema.counter"
+            [nzCount]="countConfig">
             <input
               nz-input
               [attr.id]="schema.id"
@@ -75,7 +83,9 @@
             [offset]="schema.col | col: 'offset'"
             [class]="schema.class | reactive: model : schema : control | class"
             [style]="schema.style | reactive: model : schema : control | style"
-            [nzAllowClear]="schema.clearable">
+            [nzAllowClear]="schema.clearable"
+            [nzShowCount]="schema.counter"
+            [nzCount]="countConfig">
             <input
               nz-input
               [attr.id]="schema.id"
@@ -132,7 +142,9 @@
             [offset]="schema.col | col: 'offset'"
             [class]="schema.class | reactive: model : schema : control | class"
             [style]="schema.style | reactive: model : schema : control | style"
-            [nzAllowClear]="schema.clearable">
+            [nzAllowClear]="schema.clearable"
+            [nzShowCount]="schema.counter"
+            [nzCount]="countConfig">
             <input
               nz-input
               [attr.id]="schema.id"

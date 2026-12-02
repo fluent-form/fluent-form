@@ -63,8 +63,26 @@ export class TextFieldExampleComponent {
       .label('With clear button')
       .placeholder('Please enter')
       .clearable(true)
+      .counter(true)
+      .col(4);
+
+    textField('counter')
+      .label('With Counter')
+      .placeholder('Please enter')
+      .clearable(true)
+      .defaultValue('AA🔥🔥')
+      .counter({
+        max: 20,
+        strategy: this.countStrategyFn
+      })
       .col(4);
   });
 
   readonly model = signal({});
+
+  countStrategyFn: (v: string) => number = v => runes(v).length;
+}
+
+function runes(str: string): string[] {
+  return [...str];
 }

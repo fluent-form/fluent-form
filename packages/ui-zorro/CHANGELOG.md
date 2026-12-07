@@ -1,3 +1,19 @@
+## 0.31.2 (2026-12-07)
+
+### 🚀 Features
+
+- **ui-zorro/text-field:** add counter options to text field schema ([#257](https://github.com/fluent-form/fluent-form/pull/257))
+
+### 🩹 Fixes
+
+- **ui-zorro/collapse:** set default value for nzShowArrow to true ([222266dc](https://github.com/fluent-form/fluent-form/commit/222266dc))
+
+### ❤️ Thank You
+
+- hyperlife1119 @HyperLife1119
+- HyperLife1119 @HyperLife1119
+- iaosee @iaosee
+
 ## 0.31.1 (2026-11-03)
 
 ### 🚀 Features

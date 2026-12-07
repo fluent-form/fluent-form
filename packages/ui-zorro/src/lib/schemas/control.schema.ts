@@ -46,7 +46,6 @@ import { Labelful } from './interfaces';
 export interface AbstractZorroControlSchema<Key extends SchemaKey = SchemaKey, Val = SafeAny>
   extends AbstractControlSchema<Key, Val>, Labelful {
   feedback?: boolean;
-  hint?: string | TemplateRef<void>;
   /** Error message for control */
   tips?: {
     success?: string | TemplateRef<{ $implicit: FormControl<Val> }>;

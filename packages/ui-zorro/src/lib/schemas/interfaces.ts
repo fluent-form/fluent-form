@@ -20,6 +20,7 @@ export interface Label {
 export interface Labelful {
   label?: MaybeSchemaReactiveFn<AbstractSchema, string | Label | null>;
   tooltip?: string | Tooltip;
+  hint?: string | TemplateRef<void>;
 }
 
 export interface Icon {

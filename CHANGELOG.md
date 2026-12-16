@@ -1,3 +1,13 @@
+## 0.31.3 (2026-12-16)
+
+### 🚀 Features
+
+- **ui-zorro/number-field:** add keyboard option ([c4d35099](https://github.com/fluent-form/fluent-form/commit/c4d35099))
+
+### ❤️ Thank You
+
+- HyperLife1119 @HyperLife1119
+
 ## 0.31.2 (2026-12-07)
 
 ### 🚀 Features

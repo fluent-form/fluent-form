@@ -1,3 +1,7 @@
+## 0.31.3 (2026-12-16)
+
+This was a version bump only for core to align it with other projects, there were no code changes.
+
 ## 0.31.2 (2026-12-07)
 
 This was a version bump only for core to align it with other projects, there were no code changes.

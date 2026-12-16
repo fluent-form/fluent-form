@@ -24,11 +24,11 @@ import {
   NzCascaderSize,
   NzShowSearchOptions
 } from 'ng-zorro-antd/cascader';
-import { NzCountConfig } from 'ng-zorro-antd/input';
 import { NzCheckboxComponent, NzCheckboxGroupComponent } from 'ng-zorro-antd/checkbox';
 import { NzColorPickerComponent } from 'ng-zorro-antd/color-picker';
 import { NzSizeDSType, NzSizeLDSType, NzVariant } from 'ng-zorro-antd/core/types';
 import { NzDateMode, NzDatePickerComponent, NzRangePickerComponent, SupportTimeOptions } from 'ng-zorro-antd/date-picker';
+import { NzCountConfig } from 'ng-zorro-antd/input';
 import { NzInputNumberComponent } from 'ng-zorro-antd/input-number';
 import { NzRadioButtonStyle, NzRadioGroupComponent } from 'ng-zorro-antd/radio';
 import { NzRateComponent } from 'ng-zorro-antd/rate';
@@ -155,6 +155,7 @@ export interface NumberFieldControlSchema<Key extends SingleSchemaKey = SingleSc
   precision?: number;
   /** Step length */
   step?: number;
+  keyboard?: boolean;
   addons?: {
     before?: MaybeSchemaReactiveFn<NumberFieldControlSchema, string | TemplateRef<void> | null>;
     after?: MaybeSchemaReactiveFn<NumberFieldControlSchema, string | TemplateRef<void> | null>;

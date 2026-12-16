@@ -26,7 +26,8 @@
       [nzReadOnly]="schema.readonly | reactive: model : schema : control"
       [nzSize]="schema.size!"
       [nzStatus]="(control | status)()"
-      [nzVariant]="schema.variant ?? 'outlined'">
+      [nzVariant]="schema.variant ?? 'outlined'"
+      [nzKeyboard]="schema.keyboard ?? true">
       @if (addonBefore) {
         <ng-template
           nzInputAddonBefore

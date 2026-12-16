@@ -27,7 +27,8 @@
       [nzSize]="schema.size!"
       [nzStatus]="(control | status)()"
       [nzVariant]="schema.variant ?? 'outlined'"
-      [nzKeyboard]="schema.keyboard ?? true">
+      [nzKeyboard]="schema.keyboard ?? true"
+      [nzChangeOnWheel]="schema.changeOnWheel ?? true">
       @if (addonBefore) {
         <ng-template
           nzInputAddonBefore

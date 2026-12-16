@@ -156,6 +156,7 @@ export interface NumberFieldControlSchema<Key extends SingleSchemaKey = SingleSc
   /** Step length */
   step?: number;
   keyboard?: boolean;
+  changeOnWheel?: boolean;
   addons?: {
     before?: MaybeSchemaReactiveFn<NumberFieldControlSchema, string | TemplateRef<void> | null>;
     after?: MaybeSchemaReactiveFn<NumberFieldControlSchema, string | TemplateRef<void> | null>;

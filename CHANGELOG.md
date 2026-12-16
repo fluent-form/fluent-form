@@ -1,3 +1,13 @@
+## 0.31.4 (2026-12-16)
+
+### 🚀 Features
+
+- **ui-zorro/number-field:** add changeOnWheel option ([507a9a43](https://github.com/fluent-form/fluent-form/commit/507a9a43))
+
+### ❤️ Thank You
+
+- HyperLife1119 @HyperLife1119
+
 ## 0.31.3 (2026-12-16)
 
 ### 🚀 Features
